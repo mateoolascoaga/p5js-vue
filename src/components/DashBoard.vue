@@ -28,7 +28,7 @@ import { links } from '../router/index';
         </div>
     </aside>
 
-    <div class="bg-gray-200 w-full pt-14 min-h-[calc(100vh-50px)] relative overflow-y-auto lg:ml-56">
+    <div class="bg-gray-200 w-full pt-14 min-h-[calc(100vh-50px)] lg:w-[calc(100%-14rem)] relative overflow-y-auto lg:ml-56">
         <RouterView />
     </div>
 
