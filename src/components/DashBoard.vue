@@ -18,7 +18,7 @@ import { links } from '../router/index';
     </div>
     </nav>
 
-    <aside class="fixed hidden lg:flex flex-col h-full w-56 top-0 left-0 pt-14 flex-shrink-0">
+    <aside class="fixed hidden lg:flex flex-col h-full w-56 top-0 left-0 pt-14 shrink-0">
        <div class="flex flex-col flex-1 min-h-0 border border-gray-200 bg-white pt-5 pb-4 overflow-y-auto px-1">
         <ul class="space-y-2 pl-4 pb-2">
             <li v-for="link in links" :key="link.to">
